@@ -4,3 +4,8 @@ fn main(){
     let age = age;
     println!("{age}")
 }
+/*fn main() {
+    let spaces = "   ";
+    let spaces = spaces.len();
+    println!("{spaces}");
+}*/
