@@ -1,11 +1,6 @@
-fn main(){
-    let mut age = 32;
-    age = age + 23;
-    let age = age;
-    println!("{age}")
+fn main() {
+   let gym_reps = 10;
+   println!("I plan to do {gym_reps} reps");
+   let gym_reps = 15;
+   println!("I plan to do {gym_reps} reps");
 }
-/*fn main() {
-    let spaces = "   ";
-    let spaces = spaces.len();
-    println!("{spaces}");
-}*/
